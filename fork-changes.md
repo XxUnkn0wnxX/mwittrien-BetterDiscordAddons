@@ -17,6 +17,14 @@ The current comparison base is upstream commit `368d78c137e8d6b65eb035330146ab3c
 
 The October 28 checkpoint completed the reported public-alias repairs on develop. Lookup results, native-export evidence and conditional UI validation remain separate below; the upstream comparison branch stays clean.
 
+## Composer padding — December 1
+
+Discord's updated class names let BDFDB's legacy font-size padding override reach the native composer. In Discord Stable, it applied `11px` vertical padding to the 16px editor and placeholder, leaving the text 6.25 CSS pixels above the button centers. Temporarily removing the override restored Discord's `17px` padding and reduced the offset to 0.25 CSS pixels.
+
+The [compatibility stylesheet](Library/_res/0BDFDB.raw.css) now excludes native `slateTextArea_` and `textArea_` class tokens by prefix. This protects the editor and placeholder across class hash changes while preserving all seven legacy padding aliases and their values for other consumers. Retire this repair when upstream replaces or removes these aliases and the affected composer paths retain Discord's native padding.
+
+The maintainer confirmed the composer alignment after reloading Discord Stable with the patched stylesheet installed.
+
 ## Profile popout tooltip layering — December 1
 
 ShowConnections hover labels could appear behind the profile card. Discord frontend build **681930** renders the card in an app layer. The [BDFDB tooltip constructor](Library/0BDFDB.plugin.js) now prefers the layer containing `.user-profile-popout` when the anchor is inside that card. It appends the tooltip after the card in that layer and uses the existing container search when there is no matching ancestor.

@@ -1833,33 +1833,33 @@ input[REPLACE_CLASS_input][REPLACE_CLASS_inputerror] {
     height: 12px;
 }
 
-/* legacy-native/350583.js maps each fontSize*Padding token. The two live
- * editor classes own their dynamic padding and are explicitly excluded. */
-.bdfdb-compat-textareafontsize12padding:not(.slateTextArea_ec4baf):not(.textArea__74017) {
+/* legacy-native/350583.js maps each fontSize*Padding token. Discord's native
+ * editor classes own their dynamic padding across frontend class hashes. */
+.bdfdb-compat-textareafontsize12padding:not([class^="slateTextArea_"], [class*=" slateTextArea_"]):not([class^="textArea_"], [class*=" textArea_"]) {
     padding-top: 14px;
     padding-bottom: 14px;
 }
-.bdfdb-compat-textareafontsize14padding:not(.slateTextArea_ec4baf):not(.textArea__74017) {
+.bdfdb-compat-textareafontsize14padding:not([class^="slateTextArea_"], [class*=" slateTextArea_"]):not([class^="textArea_"], [class*=" textArea_"]) {
     padding-top: 13px;
     padding-bottom: 12px;
 }
-.bdfdb-compat-textareafontsize15padding:not(.slateTextArea_ec4baf):not(.textArea__74017) {
+.bdfdb-compat-textareafontsize15padding:not([class^="slateTextArea_"], [class*=" slateTextArea_"]):not([class^="textArea_"], [class*=" textArea_"]) {
     padding-top: 12px;
     padding-bottom: 12px;
 }
-.bdfdb-compat-textareafontsize16padding:not(.slateTextArea_ec4baf):not(.textArea__74017) {
+.bdfdb-compat-textareafontsize16padding:not([class^="slateTextArea_"], [class*=" slateTextArea_"]):not([class^="textArea_"], [class*=" textArea_"]) {
     padding-top: 11px;
     padding-bottom: 11px;
 }
-.bdfdb-compat-textareafontsize18padding:not(.slateTextArea_ec4baf):not(.textArea__74017) {
+.bdfdb-compat-textareafontsize18padding:not([class^="slateTextArea_"], [class*=" slateTextArea_"]):not([class^="textArea_"], [class*=" textArea_"]) {
     padding-top: 9px;
     padding-bottom: 9px;
 }
-.bdfdb-compat-textareafontsize20padding:not(.slateTextArea_ec4baf):not(.textArea__74017) {
+.bdfdb-compat-textareafontsize20padding:not([class^="slateTextArea_"], [class*=" slateTextArea_"]):not([class^="textArea_"], [class*=" textArea_"]) {
     padding-top: 8px;
     padding-bottom: 9px;
 }
-.bdfdb-compat-textareafontsize24padding:not(.slateTextArea_ec4baf):not(.textArea__74017) {
+.bdfdb-compat-textareafontsize24padding:not([class^="slateTextArea_"], [class*=" slateTextArea_"]):not([class^="textArea_"], [class*=" textArea_"]) {
     padding-top: 5px;
     padding-bottom: 6px;
 }
